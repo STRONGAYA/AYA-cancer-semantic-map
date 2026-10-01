@@ -11185,7 +11185,7 @@
               }
             },
             "eortc_qlq_aya_AYAAL": {
-              "mapsTo": "schema:variable/eortc_qlq_aya_AYAAL",
+              "mapsTo": "schema:variable/eortc_qlq_aya_activity_limit_AYAAL",
               "localColumn": "AYAAL",
               "localMappings": {
                 "missing_or_unspecified": [
@@ -11194,7 +11194,7 @@
               }
             },
             "eortc_qlq_aya_AYAWO": {
-              "mapsTo": "schema:variable/eortc_qlq_aya_AYAWO",
+              "mapsTo": "schema:variable/eortc_qlq_aya_worry_AYAWO",
               "localColumn": "AYAWO",
               "localMappings": {
                 "missing_or_unspecified": [
@@ -11203,7 +11203,7 @@
               }
             },
             "eortc_qlq_aya_AYASE": {
-              "mapsTo": "schema:variable/eortc_qlq_aya_AYASE",
+              "mapsTo": "schema:variable/eortc_qlq_aya_self_esteem_AYASE",
               "localColumn": "AYASE",
               "localMappings": {
                 "missing_or_unspecified": [
@@ -11212,7 +11212,7 @@
               }
             },
             "eortc_qlq_aya_AYARE": {
-              "mapsTo": "schema:variable/eortc_qlq_aya_AYARE",
+              "mapsTo": "schema:variable/eortc_qlq_aya_relationships_AYARE",
               "localColumn": "AYARE",
               "localMappings": {
                 "missing_or_unspecified": [
@@ -11221,7 +11221,7 @@
               }
             },
             "eortc_qlq_aya_AYARFD": {
-              "mapsTo": "schema:variable/eortc_qlq_aya_AYARFD",
+              "mapsTo": "schema:variable/eortc_qlq_aya_restricted_food_drink_AYARFD",
               "localColumn": "AYARFD",
               "localMappings": {
                 "missing_or_unspecified": [
@@ -11230,7 +11230,7 @@
               }
             },
             "eortc_qlq_aya_AYAWG": {
-              "mapsTo": "schema:variable/eortc_qlq_aya_AYAWG",
+              "mapsTo": "schema:variable/eortc_qlq_aya_weight_gain_AYAWG",
               "localColumn": "AYAWG",
               "localMappings": {
                 "missing_or_unspecified": [
@@ -11239,7 +11239,7 @@
               }
             },
             "eortc_qlq_aya_AYAWL": {
-              "mapsTo": "schema:variable/eortc_qlq_aya_AYAWL",
+              "mapsTo": "schema:variable/eortc_qlq_aya_weight_loss_AYAWL",
               "localColumn": "AYAWL",
               "localMappings": {
                 "missing_or_unspecified": [
@@ -11248,7 +11248,7 @@
               }
             },
             "eortc_qlq_aya_AYALO": {
-              "mapsTo": "schema:variable/eortc_qlq_aya_AYALO",
+              "mapsTo": "schema:variable/eortc_qlq_aya_looking_after_AYALO",
               "localColumn": "AYALO",
               "localMappings": {
                 "missing_or_unspecified": [
@@ -11257,7 +11257,7 @@
               }
             },
             "eortc_qlq_aya_AYAEW": {
-              "mapsTo": "schema:variable/eortc_qlq_aya_AYAEW",
+              "mapsTo": "schema:variable/eortc_qlq_aya_problems_edu_work_AYAEW",
               "localColumn": "AYAEW",
               "localMappings": {
                 "missing_or_unspecified": [
@@ -11266,7 +11266,7 @@
               }
             },
             "eortc_qlq_aya_AYARO": {
-              "mapsTo": "schema:variable/eortc_qlq_aya_AYARO",
+              "mapsTo": "schema:variable/eortc_qlq_aya_romantic_life_AYARO",
               "localColumn": "AYARO",
               "localMappings": {
                 "missing_or_unspecified": [
@@ -11275,7 +11275,7 @@
               }
             },
             "eortc_qlq_aya_AYASL": {
-              "mapsTo": "schema:variable/eortc_qlq_aya_AYASL",
+              "mapsTo": "schema:variable/eortc_qlq_aya_sex_life_AYASL",
               "localColumn": "AYASL",
               "localMappings": {
                 "missing_or_unspecified": [
@@ -11284,7 +11284,7 @@
               }
             },
             "eortc_qlq_aya_AYACR": {
-              "mapsTo": "schema:variable/eortc_qlq_aya_AYACR",
+              "mapsTo": "schema:variable/eortc_qlq_aya_change_residence_AYACR",
               "localColumn": "AYACR",
               "localMappings": {
                 "missing_or_unspecified": [
@@ -11293,7 +11293,7 @@
               }
             },
             "eortc_qlq_aya_AYAEM": {
-              "mapsTo": "schema:variable/eortc_qlq_aya_AYAEM",
+              "mapsTo": "schema:variable/eortc_qlq_aya_early_menopause_gain_AYAEM",
               "localColumn": "AYAEM",
               "localMappings": {
                 "missing_or_unspecified": [
@@ -11308,13 +11308,13 @@
                 "score_0_not_at_all": [
                   "0"
                 ],
-                "score_1_occasionally": [
+                "score_1_time_to_time": [
                   "1"
                 ],
-                "score_2_a_lot_of_the_time": [
+                "score_2_a_lot_of_time": [
                   "2"
                 ],
-                "score_3_most_of_the_time": [
+                "score_3_most_of_time": [
                   "3"
                 ],
                 "missing_or_unspecified": [
@@ -11326,16 +11326,16 @@
               "mapsTo": "schema:variable/hads_q2",
               "localColumn": "HADS_Q2",
               "localMappings": {
-                "score_0_definitely_as_much": [
+                "score_0_definitely": [
                   "0"
                 ],
-                "score_1_not_quite_so_much": [
+                "score_1_not_much": [
                   "1"
                 ],
-                "score_2_only_a_little": [
+                "score_2_a_little": [
                   "2"
                 ],
-                "score_3_hardly_at_all": [
+                "score_3_hardly": [
                   "3"
                 ],
                 "missing_or_unspecified": [
@@ -11347,13 +11347,13 @@
               "mapsTo": "schema:variable/hads_q3",
               "localColumn": "HADS_Q3",
               "localMappings": {
-                "score_3_very_definitely_and_quite_badly": [
+                "score_3_very_and_badly": [
                   "3"
                 ],
-                "score_2_yes_but_not_too_badly": [
+                "score_2_yes_not_badly": [
                   "2"
                 ],
-                "score_1_a_little_but_it_doesnt_worry_me": [
+                "score_1_a_little": [
                   "1"
                 ],
                 "score_0_not_at_all": [
@@ -11368,13 +11368,13 @@
               "mapsTo": "schema:variable/hads_q4",
               "localColumn": "HADS_Q4",
               "localMappings": {
-                "score_0_as_much_as_i_always_could": [
+                "score_0_as_much_as_i_could": [
                   "0"
                 ],
-                "score_1_not_quite_so_much_now": [
+                "score_1_not_much": [
                   "1"
                 ],
-                "score_2_definitely_not_so_much_now": [
+                "score_2_definitely_not_much": [
                   "2"
                 ],
                 "score_3_not_at_all": [
@@ -11389,16 +11389,16 @@
               "mapsTo": "schema:variable/hads_q5",
               "localColumn": "HADS_Q5",
               "localMappings": {
-                "score_3_a_great_deal_of_the_time": [
+                "score_3_great_deal_of_time": [
                   "3"
                 ],
-                "score_2_a_lot_of_the_time": [
+                "score_2_a_lot_of_time": [
                   "2"
                 ],
-                "score_1_from_time_to_time_but_not_too_often": [
+                "score_1_time_to_time": [
                   "1"
                 ],
-                "score_0_not_at_all": [
+                "score_0_only_occasionally": [
                   "0"
                 ],
                 "missing_or_unspecified": [
@@ -11410,16 +11410,16 @@
               "mapsTo": "schema:variable/hads_q6",
               "localColumn": "HADS_Q6",
               "localMappings": {
-                "score_3_not_at_all": [
+                "score_3_most_times": [
                   "3"
                 ],
-                "score_2_not_often": [
+                "score_2_sometimes": [
                   "2"
                 ],
-                "score_1_sometimes": [
+                "score_1_not_often": [
                   "1"
                 ],
-                "score_0_most_of_the_time": [
+                "score_0_not_at_all": [
                   "0"
                 ],
                 "missing_or_unspecified": [
@@ -11452,13 +11452,13 @@
               "mapsTo": "schema:variable/hads_q8",
               "localColumn": "HADS_Q8",
               "localMappings": {
-                "score_3_most_of_the_time": [
+                "score_3_nearly_all_time": [
                   "3"
                 ],
-                "score_2_quite_often": [
+                "score_2_very_often": [
                   "2"
                 ],
-                "score_1_sometimes": [
+                "score_1_somtimes": [
                   "1"
                 ],
                 "score_0_not_at_all": [
@@ -11497,13 +11497,13 @@
                 "score_3_definitely": [
                   "3"
                 ],
-                "score_2_i_dont_take_as_much_care_as_i_should": [
+                "score_2_not_as_much_as_should": [
                   "2"
                 ],
-                "score_1_i_may_not_take_quite_as_much_care": [
+                "score_1_not_as_much": [
                   "1"
                 ],
-                "score_0_i_take_just_as_much_care_as_ever": [
+                "score_0_as_much_as_ever": [
                   "0"
                 ],
                 "missing_or_unspecified": [
@@ -11536,13 +11536,13 @@
               "mapsTo": "schema:variable/hads_q12",
               "localColumn": "HADS_Q12",
               "localMappings": {
-                "score_0_as_much_as_i_ever_did": [
+                "score_0_as_much_as_ever": [
                   "0"
                 ],
-                "score_1_rather_less_than_i_used_to": [
+                "score_1_rather_less": [
                   "1"
                 ],
-                "score_2_definitely_less_than_i_used_to": [
+                "score_2_definitely_less": [
                   "2"
                 ],
                 "score_3_hardly_at_all": [
@@ -11557,7 +11557,7 @@
               "mapsTo": "schema:variable/hads_q13",
               "localColumn": "HADS_Q13",
               "localMappings": {
-                "score_3_very_often_indeed": [
+                "score_3_very_often": [
                   "3"
                 ],
                 "score_2_quite_often": [
@@ -11762,19 +11762,19 @@
               "mapsTo": "schema:variable/bespoke_q90_survivorship_support",
               "localColumn": "col_89_Jak_ocenia_Pani_Pan_informacj",
               "localMappings": {
-                "poor": [
+                "score_0_poor": [
                   "Slabo"
                 ],
-                "average": [
+                "score_1_fair": [
                   "Przecietnie"
                 ],
-                "good": [
+                "score_2_good": [
                   "Dobrze"
                 ],
-                "very_good": [
+                "score_3_very_good": [
                   "Bardzo dobrze"
                 ],
-                "excellent": [
+                "score_4_excellent": [
                   "Doskonale"
                 ],
                 "missing_or_unspecified": [
