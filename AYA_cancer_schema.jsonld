@@ -11841,7 +11841,7 @@
               }
             },
             "hormone_therapy": {
-              "mapsTo": "schema:variable/chemotherapy",
+              "mapsTo": "schema:variable/hormone_therapy",
               "localColumn": "hormone_therapy",
               "localMappings": {
                 "yes": [
@@ -11856,7 +11856,7 @@
               }
             },
             "immunotherapy": {
-              "mapsTo": "schema:variable/chemotherapy",
+              "mapsTo": "schema:variable/immunotherapy",
               "localColumn": "immunotherapy",
               "localMappings": {
                 "yes": [
@@ -11871,7 +11871,7 @@
               }
             },
             "radiotherapy": {
-              "mapsTo": "schema:variable/chemotherapy",
+              "mapsTo": "schema:variable/radiotherapy",
               "localColumn": "radiotherapy",
               "localMappings": {
                 "yes": [
